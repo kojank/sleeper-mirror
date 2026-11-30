@@ -59,8 +59,12 @@
     "daily_waivers_last_ran": 8
   },
   "avatar": "39317e9ca3dfe782336bffa8cc48bacf",
-  "company_id": null,
   "league_id": "1393656255356088320",
+  "company_id": null,
+  "shard": 945,
+  "season": "2026",
+  "season_type": "regular",
+  "sport": "nfl",
   "scoring_settings": {
     "sack": 1.0,
     "qb_hit": 0.0,
@@ -211,20 +215,16 @@
     "st_ff": 2.0,
     "idp_tkl_ast": 0.5
   },
-  "season": "2026",
-  "season_type": "regular",
-  "shard": 945,
-  "sport": "nfl",
-  "last_message_id": "1432827619149115392",
+  "last_message_id": "1432874117140348928",
   "last_author_avatar": null,
   "last_author_display_name": "sys",
+  "draft_id": "1395149886264987648",
   "last_author_id": "166666666666666666",
   "last_author_is_bot": true,
   "last_message_attachment": null,
   "last_message_text_map": null,
-  "last_message_time": 1795975234357,
+  "last_message_time": 1795986320342,
   "last_pinned_message_id": "1432679685644390400",
-  "draft_id": "1395149886264987648",
   "last_read_id": null,
   "previous_league_id": "0",
   "roster_positions": [
@@ -253,9 +253,9 @@
     "BN",
     "BN"
   ],
-  "group_id": null,
   "bracket_id": null,
   "bracket_overrides_id": null,
+  "group_id": null,
   "loser_bracket_id": null,
   "loser_bracket_overrides_id": null,
   "total_rosters": 12
