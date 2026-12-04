@@ -34,7 +34,8 @@
       "8112",
       "8167",
       "8330",
-      "8339"
+      "8339",
+      "9228"
     ],
     "reserve": [
       "13276",
@@ -53,7 +54,7 @@
       "total_moves": 0,
       "waiver_adjusted": 13,
       "waiver_budget_used": 0,
-      "waiver_position": 11,
+      "waiver_position": 12,
       "wins": 7
     },
     "starters": [
@@ -255,7 +256,7 @@
       "total_moves": 0,
       "waiver_adjusted": 13,
       "waiver_budget_used": 0,
-      "waiver_position": 12,
+      "waiver_position": 11,
       "wins": 8
     },
     "starters": [
