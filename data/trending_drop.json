@@ -1,102 +1,102 @@
 [
   {
-    "count": 871533,
+    "count": 1006704,
     "player_id": "13286"
   },
   {
-    "count": 474138,
+    "count": 472392,
     "player_id": "12540"
   },
   {
-    "count": 120204,
+    "count": 117135,
     "player_id": "9480"
   },
   {
-    "count": 63512,
+    "count": 64688,
     "player_id": "7567"
   },
   {
-    "count": 56208,
+    "count": 59472,
     "player_id": "11610"
   },
   {
-    "count": 52722,
+    "count": 55350,
     "player_id": "9482"
   },
   {
-    "count": 51128,
-    "player_id": "12545"
-  },
-  {
-    "count": 49768,
+    "count": 54632,
     "player_id": "4017"
   },
   {
-    "count": 48968,
+    "count": 53128,
+    "player_id": "12545"
+  },
+  {
+    "count": 51344,
     "player_id": "4035"
   },
   {
-    "count": 47369,
+    "count": 49007,
     "player_id": "10218"
   },
   {
-    "count": 44739,
-    "player_id": "9506"
-  },
-  {
-    "count": 42840,
+    "count": 46098,
     "player_id": "JAX"
   },
   {
-    "count": 41704,
-    "player_id": "11783"
+    "count": 45252,
+    "player_id": "9506"
   },
   {
-    "count": 37116,
-    "player_id": "2505"
-  },
-  {
-    "count": 36732,
-    "player_id": "12491"
-  },
-  {
-    "count": 35982,
-    "player_id": "5012"
-  },
-  {
-    "count": 35624,
-    "player_id": "13276"
-  },
-  {
-    "count": 34076,
-    "player_id": "13322"
-  },
-  {
-    "count": 32553,
-    "player_id": "6130"
-  },
-  {
-    "count": 30924,
-    "player_id": "5995"
-  },
-  {
-    "count": 30688,
-    "player_id": "13424"
-  },
-  {
-    "count": 30096,
+    "count": 43872,
     "player_id": "8121"
   },
   {
-    "count": 29608,
+    "count": 43320,
+    "player_id": "11783"
+  },
+  {
+    "count": 39690,
+    "player_id": "2505"
+  },
+  {
+    "count": 39336,
+    "player_id": "12491"
+  },
+  {
+    "count": 38097,
+    "player_id": "5012"
+  },
+  {
+    "count": 36424,
+    "player_id": "13276"
+  },
+  {
+    "count": 34720,
+    "player_id": "13322"
+  },
+  {
+    "count": 33417,
+    "player_id": "6130"
+  },
+  {
+    "count": 32376,
+    "player_id": "13424"
+  },
+  {
+    "count": 32130,
+    "player_id": "5995"
+  },
+  {
+    "count": 30856,
     "player_id": "13296"
   },
   {
-    "count": 29196,
-    "player_id": "12718"
+    "count": 29970,
+    "player_id": "10213"
   },
   {
-    "count": 28620,
-    "player_id": "10213"
+    "count": 29876,
+    "player_id": "WAS"
   }
 ]
