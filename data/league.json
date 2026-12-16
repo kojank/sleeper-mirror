@@ -1,13 +1,13 @@
 {
   "name": "Diana Vrabel Jr home league",
-  "status": "in_season",
+  "status": "post_season",
   "metadata": {
     "auto_continue": "on",
     "keeper_deadline": "7"
   },
   "settings": {
     "best_ball": 0,
-    "last_report": 13,
+    "last_report": 14,
     "waiver_budget": 100,
     "disable_adds": 0,
     "capacity_override": 0,
@@ -61,10 +61,6 @@
   "avatar": "39317e9ca3dfe782336bffa8cc48bacf",
   "company_id": null,
   "league_id": "1393656255356088320",
-  "shard": 945,
-  "season": "2026",
-  "season_type": "regular",
-  "sport": "nfl",
   "scoring_settings": {
     "sack": 1.0,
     "qb_hit": 0.0,
@@ -215,15 +211,19 @@
     "st_ff": 2.0,
     "idp_tkl_ast": 0.5
   },
-  "last_message_id": "1438099669417758720",
-  "draft_id": "1395149886264987648",
+  "season": "2026",
+  "season_type": "regular",
+  "sport": "nfl",
+  "last_message_id": "1438616454839676928",
+  "shard": 945,
   "last_author_avatar": null,
   "last_author_display_name": "sys",
   "last_author_id": "166666666666666666",
   "last_author_is_bot": true,
+  "draft_id": "1395149886264987648",
   "last_message_attachment": null,
   "last_message_text_map": null,
-  "last_message_time": 1797232189091,
+  "last_message_time": 1797355400336,
   "last_pinned_message_id": "1432679685644390400",
   "last_read_id": null,
   "previous_league_id": "0",
@@ -253,10 +253,10 @@
     "BN",
     "BN"
   ],
-  "bracket_id": null,
+  "bracket_id": 1438826776871571456,
   "bracket_overrides_id": null,
   "group_id": null,
-  "loser_bracket_id": null,
+  "loser_bracket_id": 1438826776879960064,
   "loser_bracket_overrides_id": null,
   "total_rosters": 12
 }
