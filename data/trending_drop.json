@@ -1,102 +1,102 @@
 [
   {
-    "count": 227465,
+    "count": 210588,
     "player_id": "11729"
   },
   {
-    "count": 171036,
+    "count": 159651,
     "player_id": "10219"
   },
   {
-    "count": 151767,
+    "count": 156996,
     "player_id": "2505"
   },
   {
-    "count": 116224,
+    "count": 113208,
     "player_id": "8205"
   },
   {
-    "count": 107432,
+    "count": 101860,
     "player_id": "9484"
   },
   {
-    "count": 105455,
+    "count": 98364,
     "player_id": "CLE"
   },
   {
-    "count": 96246,
+    "count": 88416,
     "player_id": "6130"
   },
   {
-    "count": 84870,
+    "count": 79896,
     "player_id": "JAX"
   },
   {
-    "count": 80004,
+    "count": 75216,
     "player_id": "LV"
   },
   {
-    "count": 71451,
+    "count": 68301,
     "player_id": "DET"
   },
   {
-    "count": 69165,
+    "count": 67068,
     "player_id": "9480"
   },
   {
-    "count": 66303,
+    "count": 62226,
     "player_id": "13337"
   },
   {
-    "count": 61456,
+    "count": 58592,
     "player_id": "12472"
   },
   {
-    "count": 61120,
+    "count": 57516,
     "player_id": "11557"
   },
   {
-    "count": 60456,
+    "count": 56688,
     "player_id": "13269"
   },
   {
-    "count": 57840,
+    "count": 54072,
     "player_id": "11539"
   },
   {
-    "count": 54594,
+    "count": 51579,
     "player_id": "9482"
   },
   {
-    "count": 52336,
-    "player_id": "6650"
-  },
-  {
-    "count": 52128,
+    "count": 49854,
     "player_id": "11603"
   },
   {
-    "count": 51821,
+    "count": 49192,
+    "player_id": "6650"
+  },
+  {
+    "count": 47992,
     "player_id": "13322"
   },
   {
-    "count": 49376,
+    "count": 45960,
     "player_id": "4035"
   },
   {
-    "count": 47474,
+    "count": 44856,
     "player_id": "2020"
   },
   {
-    "count": 45115,
+    "count": 43848,
     "player_id": "7553"
   },
   {
-    "count": 43680,
-    "player_id": "9502"
+    "count": 40825,
+    "player_id": "6083"
   },
   {
-    "count": 43590,
-    "player_id": "6083"
+    "count": 40656,
+    "player_id": "9502"
   }
 ]
