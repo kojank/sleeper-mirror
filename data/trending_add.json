@@ -1,102 +1,102 @@
 [
   {
-    "count": 323088,
+    "count": 348744,
     "player_id": "12472"
   },
   {
-    "count": 273956,
+    "count": 263420,
     "player_id": "7694"
   },
   {
-    "count": 249021,
+    "count": 231975,
     "player_id": "12787"
   },
   {
-    "count": 138438,
+    "count": 143055,
     "player_id": "12500"
   },
   {
-    "count": 99837,
+    "count": 94986,
     "player_id": "9506"
   },
   {
-    "count": 91080,
+    "count": 87678,
     "player_id": "11435"
   },
   {
-    "count": 65611,
+    "count": 62069,
     "player_id": "WAS"
   },
   {
-    "count": 64860,
+    "count": 61795,
     "player_id": "5119"
   },
   {
-    "count": 61056,
+    "count": 60880,
     "player_id": "12524"
   },
   {
-    "count": 58986,
+    "count": 57096,
     "player_id": "13317"
   },
   {
-    "count": 53460,
+    "count": 50622,
     "player_id": "8111"
   },
   {
-    "count": 48060,
+    "count": 45522,
     "player_id": "12718"
   },
   {
-    "count": 43920,
+    "count": 42696,
     "player_id": "421"
   },
   {
-    "count": 37072,
-    "player_id": "1373"
-  },
-  {
-    "count": 36125,
+    "count": 36675,
     "player_id": "12469"
   },
   {
-    "count": 33152,
+    "count": 36232,
+    "player_id": "1373"
+  },
+  {
+    "count": 33952,
     "player_id": "13424"
   },
   {
-    "count": 26128,
-    "player_id": "12492"
-  },
-  {
-    "count": 25315,
+    "count": 25705,
     "player_id": "HOU"
   },
   {
-    "count": 24147,
-    "player_id": "3271"
+    "count": 25576,
+    "player_id": "12492"
   },
   {
-    "count": 23808,
+    "count": 24152,
     "player_id": "11562"
   },
   {
-    "count": 20995,
-    "player_id": "TB"
+    "count": 23256,
+    "player_id": "3271"
   },
   {
-    "count": 20528,
+    "count": 20160,
     "player_id": "1433"
   },
   {
-    "count": 19492,
+    "count": 19835,
+    "player_id": "TB"
+  },
+  {
+    "count": 19290,
     "player_id": "11648"
   },
   {
-    "count": 19044,
+    "count": 18342,
     "player_id": "5995"
   },
   {
-    "count": 18896,
+    "count": 18332,
     "player_id": "9228"
   }
 ]
